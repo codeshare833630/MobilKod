@@ -1,1 +1,1 @@
-# MobilKod
+# bunu yükledikten teşekkürler.
