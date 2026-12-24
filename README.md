@@ -1,1 +1,1 @@
-# bunu yükledikten teşekkürler.
+# bunu yüklediğin için teşekkürler.
